@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "category": "Account",
+    "question": "How do I create an account?",
+    "answer": "Click 'Sign Up' on the homepage, enter your email and a password, then verify your email address using the link we send you. Your account is active immediately after verification."
+  },
+  {
+    "id": 2,
+    "category": "Account",
+    "question": "How can I reset my password?",
+    "answer": "Go to the login page and click 'Forgot Password'. Enter the email associated with your account and we'll send you a secure link to set a new password. The link expires after 30 minutes."
+  },
+  {
+    "id": 3,
+    "category": "Account",
+    "question": "How do I change my email address?",
+    "answer": "Navigate to Settings > Account > Email, enter your new email address, and confirm it via the verification link sent to your new inbox. Your old email will remain valid until the new one is verified."
+  },
+  {
+    "id": 4,
+    "category": "Account",
+    "question": "Can I delete my account permanently?",
+    "answer": "Yes. Go to Settings > Account > Danger Zone and click 'Delete Account'. This action is irreversible and removes all your data within 30 days, in line with our data retention policy."
+  },
+  {
+    "id": 5,
+    "category": "Account",
+    "question": "How do I enable two-factor authentication?",
+    "answer": "Go to Settings > Security > Two-Factor Authentication and click 'Enable'. You can use an authenticator app like Google Authenticator or Authy to scan the QR code and generate login codes."
+  },
+  {
+    "id": 6,
+    "category": "Account",
+    "question": "How do I change my username?",
+    "answer": "Go to Settings > Account > Profile, click on your current username, and enter a new one. Usernames must be unique and can be changed once every 30 days."
+  },
+  {
+    "id": 7,
+    "category": "Account",
+    "question": "Can I merge two accounts?",
+    "answer": "Account merging isn't available as a self-service option due to data integrity concerns. Contact our support team with both account emails and we'll review whether a manual merge is possible."
+  },
+  {
+    "id": 8,
+    "category": "Account",
+    "question": "How do I update my profile picture?",
+    "answer": "Go to Settings > Account > Profile, click on your current avatar, and upload a new image. Supported formats are JPG, PNG, and GIF, with a maximum file size of 5MB."
+  },
+  {
+    "id": 9,
+    "category": "Account",
+    "question": "What should I do if I forget my username?",
+    "answer": "If you signed up with an email address, you can log in using that email directly. Otherwise, use the 'Forgot Username' link on the login page and we'll email your username to your registered address."
+  },
+  {
+    "id": 10,
+    "category": "Account",
+    "question": "How do I log out of all devices?",
+    "answer": "Go to Settings > Security > Active Sessions and click 'Log Out All Devices'. This will end every active session except the one you're currently using, and you'll need to log back in on other devices."
+  },
+  {
+    "id": 11,
+    "category": "Account",
+    "question": "Can I have multiple accounts with the same email?",
+    "answer": "No, each email address can only be associated with one account. If you need separate workspaces, you can create additional accounts using different email addresses or use our multi-workspace feature."
+  },
+  {
+    "id": 12,
+    "category": "Account",
+    "question": "How do I change my account language settings?",
+    "answer": "Go to Settings > Account > Preferences and select your preferred language from the dropdown menu. The interface will update immediately, and this setting applies to email notifications as well."
+  },
+  {
+    "id": 13,
+    "category": "Account",
+    "question": "How do I update my phone number?",
+    "answer": "Navigate to Settings > Account > Contact Information, enter your new phone number, and confirm it with the verification code sent via SMS. This number is used for account recovery and security alerts."
+  },
+  {
+    "id": 14,
+    "category": "Account",
+    "question": "What happens if I don't verify my email?",
+    "answer": "Unverified accounts have limited functionality, including restricted access to certain features and integrations. We'll send periodic reminders, and accounts left unverified for 30 days may be automatically deactivated."
+  },
+  {
+    "id": 15,
+    "category": "Account",
+    "question": "How do I disable two-factor authentication?",
+    "answer": "Go to Settings > Security > Two-Factor Authentication and click 'Disable'. You'll need to confirm with your current password and a valid authentication code before it's turned off."
+  },
+  {
+    "id": 16,
+    "category": "Account",
+    "question": "Can I recover a deleted account?",
+    "answer": "Accounts can be recovered within 30 days of deletion by contacting support and verifying your identity. After 30 days, all account data is permanently erased and cannot be restored."
+  },
+  {
+    "id": 17,
+    "category": "Account",
+    "question": "How do I link my account to Google or Facebook?",
+    "answer": "Go to Settings > Account > Connected Accounts and click 'Connect' next to Google or Facebook. You'll be redirected to authorize the connection, after which you can log in using either method."
+  },
+  {
+    "id": 18,
+    "category": "Account",
+    "question": "How do I change my timezone settings?",
+    "answer": "Go to Settings > Account > Preferences and select your timezone from the dropdown. This affects how dates and times are displayed across the platform, including notifications and reports."
+  },
+  {
+    "id": 19,
+    "category": "Account",
+    "question": "Why was my account suspended?",
+    "answer": "Accounts are typically suspended for violations of our terms of service, suspicious login activity, or unresolved billing issues. Check your email for a notice explaining the reason, or contact support for clarification."
+  },
+  {
+    "id": 20,
+    "category": "Account",
+    "question": "How do I update my notification preferences?",
+    "answer": "Go to Settings > Notifications, where you can toggle email, push, and in-app notifications individually for different types of activity, such as mentions, updates, and billing alerts."
+  },
+  {
+    "id": 21,
+    "category": "Billing",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit and debit cards (Visa, Mastercard, American Express), PayPal, and bank transfers for annual Enterprise plans."
+  },
+  {
+    "id": 22,
+    "category": "Billing",
+    "question": "How do I upgrade or downgrade my subscription plan?",
+    "answer": "Go to Settings > Billing > Plans and select the plan you want. Upgrades take effect immediately with a prorated charge, while downgrades take effect at the end of your current billing cycle."
+  },
+  {
+    "id": 23,
+    "category": "Billing",
+    "question": "Can I get a refund?",
+    "answer": "We offer a full refund within 14 days of your first purchase if you're not satisfied. Contact our support team with your order ID and we'll process it within 5 business days."
+  },
+  {
+    "id": 24,
+    "category": "Billing",
+    "question": "Where can I download my invoices?",
+    "answer": "All invoices are available under Settings > Billing > Invoice History. You can download them as PDF files for accounting and tax purposes."
+  },
+  {
+    "id": 25,
+    "category": "Billing",
+    "question": "Do you offer discounts for students or nonprofits?",
+    "answer": "Yes, we offer a 50% discount for verified students, educators, and registered nonprofit organizations. Apply through Settings > Billing > Discounts and upload supporting documentation."
+  },
+  {
+    "id": 26,
+    "category": "Billing",
+    "question": "What happens if my payment fails?",
+    "answer": "We'll automatically retry the payment three times over 7 days and notify you by email. If all attempts fail, your account will be downgraded to the free plan until payment is resolved."
+  },
+  {
+    "id": 27,
+    "category": "Billing",
+    "question": "How do I cancel my subscription?",
+    "answer": "Go to Settings > Billing > Plans and click 'Cancel Subscription'. Your plan will remain active until the end of the current billing period, after which your account will revert to the free tier."
+  },
+  {
+    "id": 28,
+    "category": "Billing",
+    "question": "Do you offer annual billing discounts?",
+    "answer": "Yes, switching to annual billing saves you the equivalent of two months compared to monthly billing. You can switch under Settings > Billing > Plans by selecting the 'Annual' toggle."
+  },
+  {
+    "id": 29,
+    "category": "Billing",
+    "question": "How do I update my billing address?",
+    "answer": "Go to Settings > Billing > Payment Details and edit the billing address field. This address is used for invoicing and may affect applicable taxes on your subscription."
+  },
+  {
+    "id": 30,
+    "category": "Billing",
+    "question": "Can I add multiple payment methods?",
+    "answer": "Yes, go to Settings > Billing > Payment Methods to add additional cards or accounts. You can designate one as your primary method, and the others will serve as backups if a charge fails."
+  },
+  {
+    "id": 31,
+    "category": "Billing",
+    "question": "What currencies do you support?",
+    "answer": "We support billing in USD, EUR, GBP, and several other major currencies, automatically determined based on your account's region. You can change your billing currency under Settings > Billing > Preferences before your next renewal."
+  },
+  {
+    "id": 32,
+    "category": "Billing",
+    "question": "How do I add a coupon or promo code?",
+    "answer": "During checkout or under Settings > Billing > Promo Codes, enter your code and click 'Apply'. The discount will be reflected immediately in your order total or next invoice."
+  },
+  {
+    "id": 33,
+    "category": "Billing",
+    "question": "Will I be charged sales tax?",
+    "answer": "Sales tax or VAT may be applied depending on your billing address and local tax regulations. The applicable tax rate is shown at checkout and itemized separately on your invoice."
+  },
+  {
+    "id": 34,
+    "category": "Billing",
+    "question": "How do I change my billing cycle date?",
+    "answer": "Your billing cycle date is set based on your initial subscription date and cannot be changed directly. However, canceling and resubscribing will reset it, though this may affect any active discounts."
+  },
+  {
+    "id": 35,
+    "category": "Billing",
+    "question": "Can I pause my subscription temporarily?",
+    "answer": "Yes, eligible plans can be paused for up to 3 months under Settings > Billing > Pause Subscription. While paused, you won't be billed but will have limited access to premium features."
+  },
+  {
+    "id": 36,
+    "category": "Billing",
+    "question": "What is your pricing for additional seats?",
+    "answer": "Additional team member seats are billed at a per-seat monthly or annual rate depending on your plan, prorated for the remainder of your billing cycle. You can view exact pricing under Settings > Billing > Plans."
+  },
+  {
+    "id": 37,
+    "category": "Billing",
+    "question": "How do I view my billing history?",
+    "answer": "Go to Settings > Billing > Invoice History to see a complete record of past charges, payment dates, and amounts. Each entry can be expanded to view a detailed breakdown."
+  },
+  {
+    "id": 38,
+    "category": "Billing",
+    "question": "Do you charge for overage usage?",
+    "answer": "Plans with usage limits, such as storage or API calls, may incur additional charges if you exceed your allotted amount. You'll receive a warning email as you approach your limit, and overage rates are listed on our pricing page."
+  },
+  {
+    "id": 39,
+    "category": "Billing",
+    "question": "How do I update my credit card information?",
+    "answer": "Go to Settings > Billing > Payment Methods, click 'Edit' next to your card, and enter the updated details. Changes take effect immediately for future charges."
+  },
+  {
+    "id": 40,
+    "category": "Billing",
+    "question": "What happens to my data if I cancel?",
+    "answer": "Your data remains accessible in a read-only state for 30 days after cancellation, giving you time to export it. After this period, all associated data is permanently deleted in accordance with our retention policy."
+  },
+  {
+    "id": 41,
+    "category": "Features",
+    "question": "Can I integrate this with Slack?",
+    "answer": "Yes. Go to Settings > Integrations > Slack and click 'Connect'. You'll be redirected to authorize the connection, after which you can choose which channels receive notifications."
+  },
+  {
+    "id": 42,
+    "category": "Features",
+    "question": "Is there a mobile app available?",
+    "answer": "Yes, our mobile apps are available for both iOS and Android. Search for our app name in the App Store or Google Play Store, and log in with your existing account credentials."
+  },
+  {
+    "id": 43,
+    "category": "Features",
+    "question": "How do I invite team members?",
+    "answer": "Go to Settings > Team > Invite Members, enter their email addresses, assign a role (Admin, Editor, or Viewer), and click 'Send Invitations'. They'll receive an email to join your workspace."
+  },
+  {
+    "id": 44,
+    "category": "Features",
+    "question": "Can I export my data?",
+    "answer": "Yes, go to Settings > Data > Export and choose CSV, JSON, or PDF format. Large exports are processed in the background and you'll receive a download link via email when ready."
+  },
+  {
+    "id": 45,
+    "category": "Features",
+    "question": "Does the platform support dark mode?",
+    "answer": "Yes, you can toggle dark mode from the user menu in the top-right corner, or set it to follow your system preferences under Settings > Appearance."
+  },
+  {
+    "id": 46,
+    "category": "Features",
+    "question": "Is there an API I can use?",
+    "answer": "Yes, we provide a REST API with full documentation. Generate an API key under Settings > Developer > API Keys, and refer to our API docs for available endpoints and rate limits."
+  },
+  {
+    "id": 47,
+    "category": "Features",
+    "question": "Can I customize notification settings?",
+    "answer": "Yes, go to Settings > Notifications to control which events trigger alerts and through which channels, such as email, push, or in-app. You can also set quiet hours to pause notifications during specific times."
+  },
+  {
+    "id": 48,
+    "category": "Features",
+    "question": "Does the platform support multiple languages?",
+    "answer": "Yes, the interface is available in over a dozen languages. You can change your language under Settings > Account > Preferences, and the platform will automatically translate menus and notifications."
+  },
+  {
+    "id": 49,
+    "category": "Features",
+    "question": "Can I create custom templates?",
+    "answer": "Yes, go to the Templates section and click 'Create New Template'. You can build templates from scratch or save any existing project as a reusable template for your team."
+  },
+  {
+    "id": 50,
+    "category": "Features",
+    "question": "Is there a way to automate workflows?",
+    "answer": "Yes, our built-in Automations feature lets you create rules that trigger actions based on events, such as moving items, sending notifications, or updating fields. Access it under Settings > Automations."
+  },
+  {
+    "id": 51,
+    "category": "Features",
+    "question": "Can I integrate with Google Calendar?",
+    "answer": "Yes. Go to Settings > Integrations > Google Calendar and click 'Connect' to sync deadlines, events, and reminders directly with your calendar in both directions."
+  },
+  {
+    "id": 52,
+    "category": "Features",
+    "question": "Does the platform offer keyboard shortcuts?",
+    "answer": "Yes, press '?' anywhere in the app to view a full list of available keyboard shortcuts for navigation, creating items, and common actions. Shortcuts can also be customized under Settings > Preferences."
+  },
+  {
+    "id": 53,
+    "category": "Features",
+    "question": "Can I set user permissions and roles?",
+    "answer": "Yes, go to Settings > Team > Roles & Permissions to assign Admin, Editor, or Viewer roles to team members, or create custom roles with granular permission controls for specific features."
+  },
+  {
+    "id": 54,
+    "category": "Features",
+    "question": "Is there a search feature?",
+    "answer": "Yes, use the global search bar at the top of the page to find projects, files, comments, and team members. Advanced filters let you narrow results by date, owner, or content type."
+  },
+  {
+    "id": 55,
+    "category": "Features",
+    "question": "Can I integrate with Zapier?",
+    "answer": "Yes, our Zapier integration lets you connect with thousands of other apps. Go to Settings > Integrations > Zapier, follow the setup instructions, and create custom automation 'Zaps' between platforms."
+  },
+  {
+    "id": 56,
+    "category": "Features",
+    "question": "Does the platform support file version history?",
+    "answer": "Yes, every file edit is automatically saved as a version. Click 'Version History' on any file to view, compare, or restore previous versions going back up to 90 days."
+  },
+  {
+    "id": 57,
+    "category": "Features",
+    "question": "Can I schedule reports?",
+    "answer": "Yes, go to Reports > Schedule, choose a report template and recurrence (daily, weekly, or monthly), and select recipients. Reports will be automatically generated and emailed on schedule."
+  },
+  {
+    "id": 58,
+    "category": "Features",
+    "question": "Is there a way to track activity logs?",
+    "answer": "Yes, Admins can view a detailed activity log under Settings > Security > Activity Log, showing logins, permission changes, and other key actions across the workspace, exportable for auditing purposes."
+  },
+  {
+    "id": 59,
+    "category": "Features",
+    "question": "Can I customize the dashboard layout?",
+    "answer": "Yes, click 'Customize' on your dashboard to add, remove, or rearrange widgets via drag and drop. Layouts can be saved and shared with your team or kept private."
+  },
+  {
+    "id": 60,
+    "category": "Features",
+    "question": "Does the platform support offline mode?",
+    "answer": "Yes, our desktop and mobile apps support offline access, allowing you to view and edit content without an internet connection. Changes automatically sync once you're back online."
+  },
+  {
+    "id": 61,
+    "category": "Technical Support",
+    "question": "The app is running slowly, what should I do?",
+    "answer": "Try clearing your browser cache and cookies, or switch to an updated browser like Chrome or Firefox. If the issue persists, check our status page for ongoing incidents or contact support."
+  },
+  {
+    "id": 62,
+    "category": "Technical Support",
+    "question": "I'm getting an error when uploading files",
+    "answer": "Make sure your file is under 50MB and in a supported format (PDF, DOCX, CSV, PNG, JPG). If the error continues, try a different browser or contact support with the exact error message."
+  },
+  {
+    "id": 63,
+    "category": "Technical Support",
+    "question": "How do I report a bug?",
+    "answer": "Go to Help > Report a Bug, describe the issue with steps to reproduce it, and attach a screenshot if possible. Our engineering team typically responds within 24-48 hours."
+  },
+  {
+    "id": 64,
+    "category": "Technical Support",
+    "question": "Is my data encrypted and secure?",
+    "answer": "Yes, all data is encrypted in transit using TLS 1.3 and at rest using AES-256 encryption. We are SOC 2 Type II compliant and undergo regular third-party security audits."
+  },
+  {
+    "id": 65,
+    "category": "Technical Support",
+    "question": "How do I contact customer support?",
+    "answer": "You can reach our support team via live chat (available 9am-6pm EST), by emailing support@example.com, or by submitting a ticket through the Help Center. Premium plans get 24/7 priority support."
+  },
+  {
+    "id": 66,
+    "category": "Technical Support",
+    "question": "Why can't I log in?",
+    "answer": "Double-check that you're using the correct email and password, and ensure caps lock is off. If you've forgotten your password, use the 'Forgot Password' link, or contact support if your account may be locked due to repeated failed attempts."
+  },
+  {
+    "id": 67,
+    "category": "Technical Support",
+    "question": "The page is not loading, what should I do?",
+    "answer": "First, check your internet connection and try refreshing the page. If the problem continues, try an incognito window to rule out extensions, or check our status page for any ongoing outages."
+  },
+  {
+    "id": 68,
+    "category": "Technical Support",
+    "question": "How do I clear my browser cache?",
+    "answer": "In most browsers, go to Settings > Privacy and Security > Clear Browsing Data, select 'Cached images and files', and click 'Clear Data'. Restart your browser afterward for changes to take effect."
+  },
+  {
+    "id": 69,
+    "category": "Technical Support",
+    "question": "Why am I not receiving email notifications?",
+    "answer": "Check your spam or junk folder first, and verify your notification settings under Settings > Notifications are enabled. Also confirm that your email address is correctly verified in Settings > Account."
+  },
+  {
+    "id": 70,
+    "category": "Technical Support",
+    "question": "What browsers are supported?",
+    "answer": "We support the latest versions of Chrome, Firefox, Safari, and Edge. For the best experience, we recommend keeping your browser updated to the most recent version available."
+  },
+  {
+    "id": 71,
+    "category": "Technical Support",
+    "question": "How do I check system status?",
+    "answer": "Visit our status page to view real-time information on system uptime, ongoing incidents, and scheduled maintenance. You can also subscribe to receive email or SMS alerts about service disruptions."
+  },
+  {
+    "id": 72,
+    "category": "Technical Support",
+    "question": "Why is my file upload stuck?",
+    "answer": "Uploads can stall due to slow or unstable internet connections, browser extensions, or files exceeding the size limit. Try pausing and resuming the upload, switching networks, or uploading in smaller batches."
+  },
+  {
+    "id": 73,
+    "category": "Technical Support",
+    "question": "How do I reset the app if it crashes?",
+    "answer": "On desktop or mobile apps, fully close and reopen the application. If the crash persists, try reinstalling the app, ensuring you're on the latest version, and report the issue through Help > Report a Bug."
+  },
+  {
+    "id": 74,
+    "category": "Technical Support",
+    "question": "Can I use the app on multiple devices simultaneously?",
+    "answer": "Yes, you can be logged in on multiple devices at the same time, and changes sync in real time across all of them. Some plans may limit the number of simultaneous active sessions."
+  },
+  {
+    "id": 75,
+    "category": "Technical Support",
+    "question": "Why am I seeing a 404 error?",
+    "answer": "A 404 error usually means the page or resource you're trying to access has been moved, renamed, or deleted, or the link you followed is outdated. Try navigating from the main dashboard, or contact support if a shared link isn't working."
+  },
+  {
+    "id": 76,
+    "category": "Technical Support",
+    "question": "How do I report a security vulnerability?",
+    "answer": "If you discover a potential security vulnerability, please email security@example.com with full details rather than posting publicly. Our security team reviews all reports promptly and may offer rewards through our responsible disclosure program."
+  },
+  {
+    "id": 77,
+    "category": "Technical Support",
+    "question": "What should I do if I suspect unauthorized access?",
+    "answer": "Immediately change your password and enable two-factor authentication under Settings > Security. Review your Active Sessions list to log out unfamiliar devices, and contact support so we can investigate further."
+  },
+  {
+    "id": 78,
+    "category": "Technical Support",
+    "question": "How do I troubleshoot sync issues?",
+    "answer": "Ensure all devices are connected to the internet and running the latest app version. Try manually triggering a sync from Settings > Sync, and if items still don't update, log out and back in to force a refresh."
+  },
+  {
+    "id": 79,
+    "category": "Technical Support",
+    "question": "Why is my data not updating in real time?",
+    "answer": "Real-time updates require a stable internet connection and an active session; brief delays can occur during high traffic periods. Refreshing the page or app usually resolves temporary delays, and persistent issues should be reported to support."
+  },
+  {
+    "id": 80,
+    "category": "Technical Support",
+    "question": "How can I download diagnostic logs?",
+    "answer": "Go to Settings > Help > Diagnostics and click 'Download Logs' to generate a file containing recent activity and error information. Attach this file when contacting support to help speed up troubleshooting."
+  },
+  {
+    "id": 81,
+    "category": "Getting Started",
+    "question": "What is the free trial period?",
+    "answer": "We offer a 14-day free trial with full access to all Pro plan features. No credit card is required to start the trial, and you'll be notified before it ends."
+  },
+  {
+    "id": 82,
+    "category": "Getting Started",
+    "question": "Do I need to install any software?",
+    "answer": "No installation is required for the web app, which runs entirely in your browser. Optional desktop and mobile apps are available for offline access and notifications."
+  },
+  {
+    "id": 83,
+    "category": "Getting Started",
+    "question": "How do I get started after signing up?",
+    "answer": "After signing up, follow the guided onboarding checklist to set up your profile, create your first project, and invite team members. You can also watch our quick-start video tutorials in the Help Center."
+  },
+  {
+    "id": 84,
+    "category": "Getting Started",
+    "question": "Is there a demo available?",
+    "answer": "Yes, you can book a live demo with our team through the 'Request Demo' button on our website, or watch a recorded product walkthrough available on our demo page at any time."
+  },
+  {
+    "id": 85,
+    "category": "Getting Started",
+    "question": "Do you offer onboarding support?",
+    "answer": "Yes, all new accounts get access to onboarding guides and email support. Business and Enterprise customers also receive a dedicated onboarding specialist for personalized setup assistance."
+  },
+  {
+    "id": 86,
+    "category": "Getting Started",
+    "question": "What are the system requirements?",
+    "answer": "The web app works on any modern browser with an internet connection. Desktop apps require Windows 10 or later, macOS 11 or later, while mobile apps require iOS 14 or Android 9 and above."
+  },
+  {
+    "id": 87,
+    "category": "Getting Started",
+    "question": "How do I import data from another tool?",
+    "answer": "Go to Settings > Data > Import and select the tool you're migrating from. Follow the step-by-step wizard to upload an export file or connect directly via API, and review the data before confirming the import."
+  },
+  {
+    "id": 88,
+    "category": "Getting Started",
+    "question": "Is there a tutorial for beginners?",
+    "answer": "Yes, our Help Center includes a 'Getting Started' section with step-by-step articles and video tutorials covering account setup, core features, and best practices for new users."
+  },
+  {
+    "id": 89,
+    "category": "Getting Started",
+    "question": "Can I try the platform before signing up?",
+    "answer": "Yes, you can explore an interactive demo workspace without creating an account from our website's 'Try It Now' button. To save your work, you'll need to sign up for a free trial afterward."
+  },
+  {
+    "id": 90,
+    "category": "Getting Started",
+    "question": "How long does setup take?",
+    "answer": "Basic setup, including creating your profile and first project, typically takes under 10 minutes. Full team onboarding with integrations and permissions usually takes a few hours, depending on your organization's size."
+  },
+  {
+    "id": 91,
+    "category": "Getting Started",
+    "question": "Do you offer training sessions?",
+    "answer": "Yes, we host regular live webinars covering platform fundamentals and advanced features, which you can register for on our Events page. Enterprise plans also include custom training sessions for teams."
+  },
+  {
+    "id": 92,
+    "category": "Getting Started",
+    "question": "What's the difference between plans?",
+    "answer": "Our plans differ mainly in storage limits, number of team members, available integrations, and support response times. A detailed comparison table is available on our Pricing page to help you choose the right one."
+  },
+  {
+    "id": 93,
+    "category": "Getting Started",
+    "question": "How do I set up my first project?",
+    "answer": "From your dashboard, click 'New Project', give it a name, and choose a template or start from scratch. You can then add tasks, invite collaborators, and customize settings specific to that project."
+  },
+  {
+    "id": 94,
+    "category": "Getting Started",
+    "question": "Can I switch plans during the trial?",
+    "answer": "Yes, during your free trial you can preview features from any plan tier without being charged. Once the trial ends, you'll be prompted to select a paid plan or continue on the free tier."
+  },
+  {
+    "id": 95,
+    "category": "Getting Started",
+    "question": "Is there documentation available?",
+    "answer": "Yes, comprehensive documentation covering all features, integrations, and the API is available in our Help Center and Developer Docs, both accessible from the main navigation menu."
+  },
+  {
+    "id": 96,
+    "category": "Getting Started",
+    "question": "How do I add my company logo and branding?",
+    "answer": "Go to Settings > Workspace > Branding to upload your company logo, set brand colors, and customize the appearance of shared documents and client-facing pages."
+  },
+  {
+    "id": 97,
+    "category": "Getting Started",
+    "question": "Can I invite a colleague to help with setup?",
+    "answer": "Yes, go to Settings > Team > Invite Members and assign them an Admin role so they can help configure settings, integrations, and permissions during initial setup."
+  },
+  {
+    "id": 98,
+    "category": "Getting Started",
+    "question": "What support is available during onboarding?",
+    "answer": "During onboarding, you have access to live chat support, onboarding checklists, and email assistance. Business and Enterprise customers receive a dedicated account manager for guided setup calls."
+  },
+  {
+    "id": 99,
+    "category": "Getting Started",
+    "question": "How do I connect my existing tools?",
+    "answer": "Go to Settings > Integrations to browse available connections, such as Slack, Google Calendar, and Zapier. Click 'Connect' on any tool and follow the authorization steps to link your accounts."
+  },
+  {
+    "id": 100,
+    "category": "Getting Started",
+    "question": "Where can I find best practices guides?",
+    "answer": "Best practices guides are available in the Help Center under 'Tips & Guides', covering topics like project organization, team collaboration, and workflow automation tailored to different use cases."
+  }
+]
