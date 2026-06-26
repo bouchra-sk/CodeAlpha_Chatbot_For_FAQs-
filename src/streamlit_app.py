@@ -29,7 +29,7 @@ with st.sidebar:
                 st.write(faq["answer"])
                 st.caption(f"Category: {faq['category']}")
     except requests.exceptions.ConnectionError:
-        st.error("⚠️ Cannot reach the API. Make sure the FastAPI backend is running.")
+        st.error(" Cannot reach the API. Make sure the FastAPI backend is running.")
 
 # --- Chat state -----------------------------------------------------------
 if "messages" not in st.session_state:
@@ -70,12 +70,12 @@ if prompt := st.chat_input("Type your question here..."):
                 full_response = answer + footer
             except requests.exceptions.ConnectionError:
                 full_response = (
-                    "⚠️ I can't reach the chatbot backend right now. "
+                    " I can't reach the chatbot backend right now. "
                     "Please make sure the FastAPI server is running on "
                     f"`{API_URL}`."
                 )
             except requests.exceptions.RequestException as exc:
-                full_response = f"⚠️ Something went wrong: {exc}"
+                full_response = f" Something went wrong: {exc}"
 
         st.markdown(full_response)
 
